@@ -95,9 +95,9 @@ The overall data processing workflow:
 
 ## 👨‍💻 Author
 
-**Farhan Ansari**
+**Farhan Irfan Ansari**
 
-BSc Artificial Intelligence and Machine Learning Student
+BSc Artificial Intelligence and Machine Learning Student at TATA INSTITUTE OF SOCIAL SCIENCES
 
 [GitHub](https://github.com/farhan696912)
 
